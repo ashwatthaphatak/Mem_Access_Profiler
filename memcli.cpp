@@ -134,5 +134,7 @@ int main(int argc, char** argv) {
     cout << "Minor faults: " << (after.minor_faults - before.minor_faults) << endl;
     cout << "Major faults: " << (after.major_faults - before.major_faults) << endl;
 
+    // RSS stands for Resident Set Size: the portion of a process’s memory that is currently loaded in physical RAM (i.e., not swapped out).
+
     return 0;
 }
