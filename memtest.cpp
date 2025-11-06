@@ -44,7 +44,7 @@ int main() {
          << chrono::duration<double>(end - start).count() << " s" << endl;
 
     cout << "Sleeping to observe memory residency (PID = " << getpid() << ")..." << endl;
-    sleep(10);
+    sleep(100);
     cout << "Done." << endl;
     return 0;
 }
